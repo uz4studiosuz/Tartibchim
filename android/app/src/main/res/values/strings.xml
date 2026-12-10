@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_desc">Keyingi namoz va bugungi natija</string>
+    <string name="blocker_desc">Tartibchim siz tanlagan ilovalarni (Instagram, YouTube, Telegram...) ochilganda yopadi. Ekran mazmuni hech qayerga yuborilmaydi, faqat ilova nomi tekshiriladi.</string>
+    <string name="blocker_label">Tartibchim himoya</string>
+</resources>
